@@ -1,3 +1,4 @@
+##class 1-
 stack- LIFO
 
 real life tech ex.:
@@ -33,4 +34,18 @@ default argument
 python- negative indexing
 __*r__ - for vertical printing of stack
 
-#valid paranthesis!!!
+#valid paranthesis!!!'
+
+##class 2-
+Linked list data structure
+
+operations:
+1. add node in beginning
+2. add node at end
+3. add node at middle
+4. delete a node
+
+onstructor- creates memory
+
+
+
