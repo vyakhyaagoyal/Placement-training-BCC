@@ -37,7 +37,7 @@ __*r__ - for vertical printing of stack
 #valid paranthesis!!!'
 
 ##class 2-
-Linked list data structure
+Linked list data structure- dynamic
 
 operations:
 1. add node in beginning
@@ -45,7 +45,24 @@ operations:
 3. add node at middle
 4. delete a node
 
-onstructor- creates memory
+constructor- creates memory
+
+##class 3-
+Linear- sequential data
+Non linear- Tree data structure
+
+tree is a non linear data structure with hierarchial relationships between its elements without having any cycle, it is basically reversed from a real life tree
+real life example:
+1. family tree
+2. file system on a computer
+3. github structure
+4. blockchain
+
+root: top node without parent
+edge: a link between parent and child
+leaf: a node which does not have children
+sibling: children of same parent
+ancestor: parent, grandparent, great grandparent of a node
 
 
 
